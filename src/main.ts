@@ -16,7 +16,12 @@ async function bootstrap(): Promise<void> {
 
   const port = config.get("port", { infer: true });
   await app.listen(port);
-  console.log(`Application is running on: http://localhost:${port}`);
+  console.log("");
+  console.log("================================================================");
+  console.log(`[Avito Stream] Application is running on: http://localhost:${port}`);
+  console.log(`[Avito Stream] Open Frontend: http://localhost:${port}/index.html`);
+  console.log("================================================================");
+  console.log("");
 }
 
 void bootstrap();
